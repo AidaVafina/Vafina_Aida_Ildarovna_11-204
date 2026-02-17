@@ -1,0 +1,126 @@
+==========================================================================================
+ИНДЕКС СКАЧАННЫХ СТРАНИЦ
+==========================================================================================
+Дата создания: 17.02.2026 15:28:30
+Всего страниц: 117
+Общий размер: 34.88 MB
+------------------------------------------------------------------------------------------
+ №  | Файл          | Размер | URL
+------------------------------------------------------------------------------------------
+  1 | page_001.html |  242.0 KB | https://www.rbc.ru/
+  2 | page_002.html |  185.5 KB | https://ria.ru/
+  3 | page_003.html |  456.4 KB | https://www.kommersant.ru/
+  4 | page_004.html | 2751.2 KB | https://www.vedomosti.ru/
+  5 | page_005.html |   61.6 KB | https://www.interfax.ru/
+  6 | page_006.html |    3.9 KB | https://www.gazeta.ru/
+  7 | page_007.html |  126.1 KB | https://lenta.ru/
+  8 | page_008.html |  439.8 KB | https://www.mk.ru/
+  9 | page_009.html |  120.3 KB | https://www.eg.ru/
+ 10 | page_010.html |  103.3 KB | https://www.bfm.ru/
+ 11 | page_011.html |  318.5 KB | https://quote.ru/
+ 12 | page_012.html |  855.3 KB | https://www.banki.ru/
+ 13 | page_013.html |  130.7 KB | https://www.1prime.ru/
+ 14 | page_014.html |    1.7 KB | https://www.finam.ru/
+ 15 | page_015.html |  344.9 KB | https://www.ng.ru/
+ 16 | page_016.html |  223.0 KB | https://nplus1.ru/
+ 17 | page_017.html |  142.8 KB | https://elementy.ru/
+ 18 | page_018.html |  258.6 KB | https://postnauka.ru/
+ 19 | page_019.html |   60.3 KB | https://www.nkj.ru/
+ 20 | page_020.html |  357.5 KB | https://www.popmech.ru/
+ 21 | page_021.html |  419.6 KB | https://habr.com/ru/articles/
+ 22 | page_022.html |  237.1 KB | https://3dnews.ru/
+ 23 | page_023.html |  178.8 KB | https://www.cnews.ru/
+ 24 | page_024.html |  410.1 KB | https://geektimes.ru/
+ 25 | page_025.html |   83.7 KB | https://www.it-world.ru/
+ 26 | page_026.html |   75.7 KB | https://www.osp.ru/
+ 27 | page_027.html |  357.5 KB | https://www.techinsider.ru/
+ 28 | page_028.html |  132.3 KB | https://warhead.su/
+ 29 | page_029.html |   42.2 KB | https://www.techcult.ru/
+ 30 | page_030.html |  165.8 KB | https://www.ferra.ru/
+ 31 | page_031.html |   94.0 KB | https://www.ixbt.com/news/
+ 32 | page_032.html |  328.6 KB | https://www.3dnews.ru/news/
+ 33 | page_033.html |  296.2 KB | https://www.overclockers.ru/
+ 34 | page_034.html |  521.4 KB | https://arzamas.academy/
+ 35 | page_035.html | 3311.2 KB | https://www.culture.ru/
+ 36 | page_036.html |   88.6 KB | https://www.theartnewspaper.ru/
+ 37 | page_037.html |  127.2 KB | https://artguide.com/
+ 38 | page_038.html |   53.0 KB | https://gorky.media/
+ 39 | page_039.html |  242.5 KB | https://polka.academy/
+ 40 | page_040.html |  227.7 KB | https://godliteratury.ru/
+ 41 | page_041.html |  169.5 KB | https://lgz.ru/
+ 42 | page_042.html |   73.1 KB | https://prosodia.ru/
+ 43 | page_043.html |  159.0 KB | https://4brain.ru/
+ 44 | page_044.html |   85.9 KB | https://www.intuit.ru/
+ 45 | page_045.html |    1.9 KB | https://universarium.org/
+ 46 | page_046.html |  161.0 KB | https://openedu.ru/
+ 47 | page_047.html |  265.5 KB | https://www.lektorium.tv/
+ 48 | page_048.html |   47.2 KB | https://stepik.org/
+ 49 | page_049.html |  660.3 KB | https://netology.ru/
+ 50 | page_050.html | 1524.2 KB | https://skillbox.ru/
+ 51 | page_051.html | 1386.0 KB | https://www.sport-express.ru/
+ 52 | page_052.html |  431.4 KB | https://www.championat.com/
+ 53 | page_053.html |  768.3 KB | https://www.sports.ru/
+ 54 | page_054.html |  187.9 KB | https://rsport.ria.ru/
+ 55 | page_055.html |  480.2 KB | https://www.sovsport.ru/
+ 56 | page_056.html |  594.8 KB | https://www.rfs.ru/
+ 57 | page_057.html |  308.1 KB | https://www.health.mail.ru/
+ 58 | page_058.html |  109.6 KB | https://www.takzdorovo.ru/
+ 59 | page_059.html |  422.9 KB | https://www.kp.ru/health/
+ 60 | page_060.html |  335.5 KB | https://www.zdorovieinfo.ru/
+ 61 | page_061.html |  110.6 KB | https://www.medvestnik.ru/
+ 62 | page_062.html |   41.6 KB | https://www.medportal.ru/
+ 63 | page_063.html |  140.6 KB | https://www.polismed.ru/
+ 64 | page_064.html |  155.0 KB | https://www.vidal.ru/
+ 65 | page_065.html |  131.1 KB | https://tonkosti.ru/
+ 66 | page_066.html |  819.4 KB | https://www.tourdom.ru/
+ 67 | page_067.html |    8.1 KB | https://experience.tripster.ru/
+ 68 | page_068.html |  286.0 KB | https://www.votpusk.ru/
+ 69 | page_069.html |  558.5 KB | https://www.vokrugsveta.ru/
+ 70 | page_070.html |  683.9 KB | https://www.russiadiscovery.ru/
+ 71 | page_071.html |   48.1 KB | https://www.svoiludi.ru/
+ 72 | page_072.html |  422.6 KB | https://www.gastronom.ru/
+ 73 | page_073.html |  280.6 KB | https://www.povarenok.ru/
+ 74 | page_074.html |  284.7 KB | https://www.edimdoma.ru/
+ 75 | page_075.html |   43.6 KB | https://www.kulina.ru/
+ 76 | page_076.html |   61.0 KB | https://www.say7.info/
+ 77 | page_077.html |   40.8 KB | https://www.gotovim.ru/
+ 78 | page_078.html |   86.7 KB | https://www.psychologies.ru/
+ 79 | page_079.html |   74.4 KB | https://www.b17.ru/
+ 80 | page_080.html |  379.0 KB | https://psy.su/
+ 81 | page_081.html |  163.7 KB | https://psychojournal.ru/
+ 82 | page_082.html |  119.6 KB | https://www.psychologos.ru/
+ 83 | page_083.html |    7.0 KB | https://www.psycho.ru/
+ 84 | page_084.html |   67.4 KB | https://www.autoreview.ru/
+ 85 | page_085.html | 1096.4 KB | https://www.zr.ru/
+ 86 | page_086.html |  178.8 KB | https://www.drom.ru/
+ 87 | page_087.html |    2.2 KB | https://www.auto.ru/
+ 88 | page_088.html |  636.9 KB | https://www.motor.ru/
+ 89 | page_089.html |   71.7 KB | https://www.drive.ru/
+ 90 | page_090.html |  603.5 KB | https://www.autonews.ru/
+ 91 | page_091.html |  776.3 KB | https://histrf.ru/
+ 92 | page_092.html |  175.2 KB | https://diletant.media/
+ 93 | page_093.html |   12.8 KB | https://www.istmira.com/
+ 94 | page_094.html |   80.5 KB | https://www.runivers.ru/
+ 95 | page_095.html |  155.3 KB | https://www.economy.gov.ru/
+ 96 | page_096.html |   35.6 KB | https://www.consultant.ru/
+ 97 | page_097.html |  199.6 KB | https://www.garant.ru/
+ 98 | page_098.html |  203.6 KB | https://pravo.ru/
+ 99 | page_099.html |   75.1 KB | https://www.advgazeta.ru/
+100 | page_100.html |  446.9 KB | https://www.rbc.ru/economics/
+101 | page_101.html | 2323.5 KB | https://www.vedomosti.ru/economics
+102 | page_102.html |  194.0 KB | https://www.kommersant.ru/finance
+103 | page_103.html |   83.0 KB | https://www.interfax.ru/business
+104 | page_104.html |   76.7 KB | https://spacegid.com/
+105 | page_105.html |   71.2 KB | https://kosmos-x.net.ru/
+106 | page_106.html |    9.0 KB | https://www.astronews.ru/
+107 | page_107.html |   57.1 KB | https://www.astronomy.ru/
+108 | page_108.html |   24.5 KB | https://ecoportal.su/
+109 | page_109.html |   35.5 KB | https://www.priroda.ru/
+110 | page_110.html |   58.4 KB | https://www.greenpeace.ru/
+111 | page_111.html |   34.6 KB | https://www.ecosystema.ru/
+112 | page_112.html |   41.0 KB | https://www.pcweek.ru/
+113 | page_113.html |  108.1 KB | https://www.computerra.ru/
+114 | page_114.html |   19.1 KB | https://www.chemport.ru/
+115 | page_115.html |    7.9 KB | https://www.fizika.ru/
+116 | page_116.html |    6.1 KB | https://www.geography.ru/
+117 | page_117.html |   49.3 KB | https://www.bibliotekar.ru/
